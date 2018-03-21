@@ -1,3 +1,3 @@
-It's just my practices, so it's not my ideas.
+CS193P 受業のデモなので、個人だけの練習です。
 
-For more information about CS193P, please go to Stanford University's offical website.
+CS193P 詳しい情報は、Stanford University の公式サイトで御覧ください。
